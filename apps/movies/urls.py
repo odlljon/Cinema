@@ -1,3 +1,7 @@
 from django.urls import path
+from . import views
 
-urlpatterns = []
+urlpatterns = [
+    path("", views.movie_list, name="movie_list"),
+    path("<slug:slug>/", views.movie_detail, name="movie_detail"),
+]

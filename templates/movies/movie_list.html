@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Filmlar</title>
+</head>
+<body>
+  <h1>Filmlar ro‘yxati</h1>
+
+  <ul>
+    {% for movie in movies %}
+      <li>
+        <a href="/movies/{{ movie.slug }}/">{{ movie.title }}</a>
+      </li>
+    {% empty %}
+      <li>Hozircha filmlar yo‘q.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
